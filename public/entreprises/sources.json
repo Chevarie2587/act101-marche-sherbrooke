@@ -1,0 +1,102 @@
+{
+  "appalaches-logo": {
+    "path": "entreprises/appalaches-logo.png",
+    "source": "https://cdn.leslibraires.ca/public/assets/logo_appalaches.png",
+    "bytes": 5611
+  },
+  "appalaches-photo": {
+    "path": "entreprises/appalaches-photo.webp",
+    "source": "https://images.leslibraires.ca/books/9782925081180/front/9782925081180_medium.webp",
+    "bytes": 43984
+  },
+  "faro-logo": {
+    "path": "entreprises/faro-logo.png",
+    "source": "https://bruleriesfaro.com/cdn/shop/files/FARO_NouveauLogo_noir.png?height=286&v=1777382708",
+    "bytes": 14893
+  },
+  "faro-photo": {
+    "path": "entreprises/faro-photo.png",
+    "source": "https://cdn.shopify.com/s/files/1/2596/7962/files/FARO_MOCKUP_908_EthiopienYirgacheffe_600x600.png?v=1773699250",
+    "bytes": 94685
+  },
+  "richesses-photo": {
+    "path": "entreprises/richesses-photo.jpg",
+    "source": "https://vraiesrichesses.com/cdn/shop/files/Tradition.jpg?v=1743604954&width=1000",
+    "bytes": 383053
+  },
+  "bloma-logo": {
+    "path": "entreprises/bloma-logo.png",
+    "source": "https://static.wixstatic.com/media/4b2675_509715da6ec64803ab65e8f8fc5c5039~mv2_d_2362_1417_s_2.png/v1/crop/x_0,y_135,w_2362,h_683/fill/w_284,h_95,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4b2675_509715da6ec64803ab65e8f8fc5c5039~mv2_d_2362_1417_s_2.png",
+    "bytes": 5839
+  },
+  "bloma-photo": {
+    "path": "entreprises/bloma-photo.jpg",
+    "source": "https://static.wixstatic.com/media/4b2675_30f714027134415394532adcd5f88887~mv2_d_2448_2448_s_4_2.jpg/v1/fit/w_1000,h_800,q_85/4b2675_30f714027134415394532adcd5f88887~mv2_d_2448_2448_s_4_2.jpg",
+    "bytes": 106801
+  },
+  "voyageur-logo": {
+    "path": "entreprises/voyageur-logo.png",
+    "source": "https://ateliervoyageur.com/wp-content/uploads/2023/08/atelier-3.png",
+    "bytes": 58046
+  },
+  "voyageur-photo": {
+    "path": "entreprises/voyageur-photo.jpg",
+    "source": "https://cdn.sanity.io/images/8myqxo4x/production/7e01aac35cea0c44f52da5689f604d08514d2c58-1920x1440.jpg?w=1000&q=85",
+    "bytes": 128618
+  },
+  "josephine-logo": {
+    "path": "entreprises/josephine-logo.png",
+    "source": "https://www.josephinemaison.com/cdn/shop/files/Josephine_Logo_Signature_seule_beige_400x.png?v=1727811392",
+    "bytes": 17831
+  },
+  "josephine-photo": {
+    "path": "entreprises/josephine-photo.jpg",
+    "source": "https://www.josephinemaison.com/cdn/shop/files/table_5ade40ec-ab83-4471-9754-2daa73e065f5_1000x.jpg?v=1772570465",
+    "bytes": 272907
+  },
+  "belle-logo": {
+    "path": "entreprises/belle-logo.webp",
+    "source": "https://images.panierdachat.app/887/Gc0N6Nnx_br-couleur-cercle.png?w=500&h=500&fit=crop",
+    "bytes": 29406
+  },
+  "belle-photo": {
+    "path": "entreprises/belle-photo.webp",
+    "source": "https://images.panierdachat.app/887/slide/7765/tpKWe7Cc_publication-facebook-940x788-px-33.jpeg?w=1920&h=800&fit=max",
+    "bytes": 82110
+  },
+  "soeurs-logo": {
+    "path": "entreprises/soeurs-logo.png",
+    "source": "https://static.wixstatic.com/media/db3717_b4c219b6e3f14170961f00df3b82c396~mv2.png/v1/fit/w_1000,h_800,q_85/db3717_b4c219b6e3f14170961f00df3b82c396~mv2.png",
+    "bytes": 39118
+  },
+  "soeurs-photo": {
+    "path": "entreprises/soeurs-photo.jpg",
+    "source": "https://static.wixstatic.com/media/0ab097_d006c38282604c47ad8c6a115e2d4faf~mv2.jpg/v1/fit/w_1000,h_800,q_85/0ab097_d006c38282604c47ad8c6a115e2d4faf~mv2.jpg",
+    "bytes": 205911
+  },
+  "tremblay-photo": {
+    "path": "entreprises/tremblay-photo.jpg",
+    "source": "https://static.wixstatic.com/media/260687_17120ca6fe774b5b8e17c755a608e798~mv2.jpg/v1/fit/w_1000,h_800,q_85/260687_17120ca6fe774b5b8e17c755a608e798~mv2.jpg",
+    "bytes": 184197
+  },
+  "moonday-logo": {
+    "path": "entreprises/moonday-logo.png",
+    "source": "https://www.moonday.ca/cdn/shop/files/Copie_de_moonday-logo-mauve_1.png?v=1742917223&width=500",
+    "bytes": 12943
+  },
+  "moonday-photo": {
+    "path": "entreprises/moonday-photo.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0297/5812/8221/files/Tezza-4470.jpg?v=1794858269&width=1000",
+    "bytes": 313712
+  },
+  "mels-logo": {
+    "path": "entreprises/mels-logo.webp",
+    "source": "https://www.lesmels.quebec/wp-content/uploads/2024/01/LES-MELS-LOGO-1000X1000.webp",
+    "bytes": 45044
+  },
+  "mels-photo": {
+    "path": "entreprises/mels-photo.png",
+    "source": "https://www.lesmels.quebec/wp-content/uploads/2026/05/Les-Mels-Ensemble-Decouverte-Pour-Hommes.png",
+    "bytes": 2296152
+  }
+}

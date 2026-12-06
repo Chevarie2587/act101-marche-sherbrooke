@@ -2,7 +2,7 @@ import * as THREE from 'three';
 
 // Reconstitution schématique à partir des vues fournies, sans données de relevé.
 // La façade donne vers +Z, la rue longe le bâtiment suivant l'axe X.
-export function createExterior(scene) {
+export function createExterior(scene, { firstRowOnly = false } = {}) {
     const group = new THREE.Group(); group.name = 'Rue Wellington et ancienne banque';
     scene.add(group); group.visible = false;
     const building = new THREE.Group(); building.name = 'Banque à trouvailles'; group.add(building);
@@ -117,29 +117,34 @@ export function createExterior(scene) {
     box(group, .3, 12.5, 25, -14.8, 5.9, -1, '#8a4e40');
     box(group, .3, 12, 24, 15.3, 5.7, -1, '#8c5142');
 
-    box(group, 154, .3, 110, 0, -.8, 1, '#b8bdab');
-    box(group, 154, .12, 13, 0, -.45, 29.5, '#777a75');
-    for (const z of [20.8, 38]) box(group, 154, .3, 4.2, 0, -.3, z, '#cbc9bd');
-    for (const z of [23, 36]) box(group, 154, .3, .2, 0, -.14, z, '#d9d4c6');
-    for (let x = -70; x <= 70; x += 10) box(group, 4, .015, .14, x, -.375, 29.5, '#e6dfc8');
-    for (let x = -70; x <= 70; x += 3) for (const z of [20.8, 38]) box(group, .025, .015, 4.2, x, -.14, z, '#aba99f');
-    const opposite = new THREE.Group(); opposite.rotation.y = Math.PI; opposite.position.set(0, 0, 53); group.add(opposite);
-    for (const [x, w, height, color] of [[-48, 23, 13, '#a29480'], [-22, 24, 11, '#a37a66'], [5, 25, 15, '#9a9c92'], [32, 23, 12, '#b0a28a'], [56, 22, 10, '#98796c']]) {
-        const block = neighbour(x, w, 20, height, color, '#cfccbc', 3, '');
-        group.remove(block); opposite.add(block);
+    if (!firstRowOnly) {
+        box(group, 154, .3, 110, 0, -.8, 1, '#b8bdab');
+        box(group, 154, .12, 13, 0, -.45, 29.5, '#777a75');
     }
+    for (const z of firstRowOnly ? [20.8] : [20.8, 38]) box(group, 154, .3, 4.2, 0, -.3, z, '#cbc9bd');
+    if (!firstRowOnly) {
+        for (const z of [23, 36]) box(group, 154, .3, .2, 0, -.14, z, '#d9d4c6');
+        for (let x = -70; x <= 70; x += 10) box(group, 4, .015, .14, x, -.375, 29.5, '#e6dfc8');
+        for (let x = -70; x <= 70; x += 3) for (const z of [20.8, 38]) box(group, .025, .015, 4.2, x, -.14, z, '#aba99f');
+        const opposite = new THREE.Group(); opposite.rotation.y = Math.PI; opposite.position.set(0, 0, 53); group.add(opposite);
+        for (const [x, w, height, color] of [[-48, 23, 13, '#a29480'], [-22, 24, 11, '#a37a66'], [5, 25, 15, '#9a9c92'], [32, 23, 12, '#b0a28a'], [56, 22, 10, '#98796c']]) {
+            const block = neighbour(x, w, 20, height, color, '#cfccbc', 3, '');
+            group.remove(block); opposite.add(block);
+        }
+    }
+
     function tree(x, z, height = 9, tone = '#657958') {
         const trunk = new THREE.Mesh(new THREE.CylinderGeometry(.25, .4, height * .6, 6), material('#77634c')); trunk.position.set(x, height * .3, z); group.add(trunk);
         const crown = new THREE.Mesh(new THREE.IcosahedronGeometry(height * .35, 1), material(tone)); crown.position.set(x, height * .75, z); crown.scale.y = 1.2; crown.castShadow = true; group.add(crown);
     }
-    for (const [x, z, h] of [[-13.8, 15, 10], [12.9, 15, 12], [-37, 20, 9], [40, 20, 10], [-22, 39, 8], [24, 39, 9]]) tree(x, z, h);
+    for (const [x, z, h] of [[-13.8, 15, 10], [12.9, 15, 12], [-37, 20, 9], [40, 20, 10], [-22, 39, 8], [24, 39, 9]].filter(([, z]) => !firstRowOnly || z < 23)) tree(x, z, h);
     for (let i = 0; i < 16; i++) tree(-57 + i * 7.3, -32 - (i % 3) * 7, 10 + (i % 4) * 1.6, ['#647b58', '#778461', '#956e48', '#536c52'][i % 4]);
     // Lampadaires verts et voitures stationnées, sans animation distrayante.
     for (const x of [-10, 35, -48]) {
         box(group, .18, 7.5, .18, x, 3.6, 21.2, '#35574b');
         const globe = new THREE.Mesh(new THREE.SphereGeometry(.5, 10, 8), material('#ded9bc')); globe.position.set(x, 7.5, 21.2); group.add(globe);
     }
-    for (const [x, z, color] of [[-26, 25, '#344b4c'], [12, 25, '#7b3430'], [46, 34, '#d7d2c4'], [-45, 34, '#596274']]) {
+    for (const [x, z, color] of firstRowOnly ? [] : [[-26, 25, '#344b4c'], [12, 25, '#7b3430'], [46, 34, '#d7d2c4'], [-45, 34, '#596274']]) {
         box(group, 4.6, 1.1, 1.9, x, .3, z, color); box(group, 2.7, .65, 1.7, x - .15, 1.13, z, '#435458');
         for (const dx of [-1.4, 1.4]) for (const dz of [-.88, .88]) box(group, .65, .65, .18, x + dx, -.02, z + dz, '#353734');
     }
